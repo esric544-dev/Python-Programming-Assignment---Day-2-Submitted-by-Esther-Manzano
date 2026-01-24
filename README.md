@@ -12,10 +12,6 @@
 - WAP to take name, age, and city as input and display: "My name is [name], I am [age] years old and I live in [city]."
 
 
-
-
-
-
 Python Assignment Solutions1. Calculate area of triangle using Heron’s formulaHeron's formula is $Area = \sqrt{s(s-a)(s-b)(s-c)}$, where $s$ is the semi-perimeter.
 
 import math
