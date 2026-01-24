@@ -1,6 +1,6 @@
-# Python-Programming-Assignment-Day-2
+` ` ` python # Python-Programming-Assignment-Day-2
 
-### **Assignment**
+Assignment**
 
 - WAP to calculate area of triangle using Heron’s formula.
 - WAP to convert a floating point number into corresponding integer.
