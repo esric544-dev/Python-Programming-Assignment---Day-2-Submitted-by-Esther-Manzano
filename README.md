@@ -1,4 +1,4 @@
-# Python-Programming-Assignment---Day-2-Submitted-by-Esther-Manzano
+# Python-Programming-Assignment-Day-2
 
 ### **Assignment**
 
